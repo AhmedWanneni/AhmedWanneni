@@ -1,72 +1,114 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="./images/cover.png" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f0c29,50:302b63,100:24243e&text=Ahmed%20Wanneni&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Systems%20Engineer&descSize=20&descAlignY=58&descColor=c4b5fd&animation=fadeIn" alt="Ahmed Wanneni — Full-Stack & AI Systems Engineer" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Ahmed Wanneni</h1>
-
-<p align="center">I'm a <strong>Full-Stack &amp; AI Systems Engineer</strong> from Tunisia.</p>
-
-- 💡 Exploring new technologies and building innovative solutions.
-- 👯 Open to collaborating on web, mobile, and AI projects.
-- 🌐 [Portfolio](https://ahmedwanneni.com)
-- ✉️ [Email me](mailto:ahmed.wanneni@gmail.com)
-- 💬 Ask me about development, AI agents, and philosophy.
-
 <p align="center">
-  <a href="https://ahmedwanneni.com">
-    <img src="./images/portfolio.svg" width="34" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/ahmed-wanneni-758a91127/">
-    <img src="./images/linkedin.svg" width="34" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://fb.com/ahmed.wanneni.3/">
-    <img src="./images/facebook.svg" width="34" alt="Facebook" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/delmasias/">
-    <img src="./images/instagram.svg" width="34" alt="Instagram" />
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+full-stack+products+end+to+end;Designing+AI+agents+%26+MCP+tooling;Writing+fast+systems+in+Rust+%26+Python;Curious+about+code+%E2%80%94+and+philosophy" alt="Typing animation" />
   </a>
 </p>
 
-## Technologies I Work With
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Tunisia-302b63?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/🤝_Open_to_collaborate-5b4bb7?style=flat-square" alt="Open to collaborate" />
+  <img src="https://img.shields.io/badge/💬_Web_·_Mobile_·_AI-24243e?style=flat-square" alt="Focus" />
+</p>
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white)
-![Claude Agents & MCP](https://img.shields.io/badge/Claude%20Agents%20%26%20MCP-%23D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<table width="100%">
+  <tr>
+    <td width="55%" valign="middle">
 
+### 👋 About me
+
+I'm a **Full-Stack & AI Systems Engineer** from Tunisia. I enjoy taking an idea from a rough sketch to a polished, production-ready product, from the interface down to the system underneath.
+
+- 💡 Exploring new technologies and building innovative solutions
+- 🤖 Designing AI agents with LangGraph, Claude Agents & MCP
+- 👯 Open to collaborating on **web**, **mobile**, and **AI** projects
+- 💬 Ask me about **development**, **AI agents**, and **philosophy**
+
+</td>
+    <td width="45%" align="center" valign="middle">
+      <img src="./images/teacup.png" alt="Hands holding a porcelain teacup" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<!-- ═══════════════ SOCIALS ═══════════════ -->
+<p align="center">
+  <a href="https://ahmedwanneni.com"><img src="https://img.shields.io/badge/Portfolio-a78bfa?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ahmed.wanneni@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-wanneni-758a91127/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://fb.com/ahmed.wanneni.3/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://instagram.com/delmasias/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+<!-- ═══════════════ STACK ═══════════════ -->
+## 🧰 Tech Stack
+
+<table width="100%">
+  <tr>
+    <td width="22%" valign="top"><b>🎨 Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,astro,vite,angular,redux,tailwind,sass&theme=dark" alt="Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>📱 Mobile</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,expo&theme=dark" alt="Mobile" />
+      <br/>
+      <sub>React Native · Expo Router · NativeWind</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>⚙️ Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,py,flask,java,spring&theme=dark" alt="Backend" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🦀 Systems</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=rust,c,cpp&theme=dark" alt="Systems" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🗄️ Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,mysql,firebase&theme=dark" alt="Databases" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🛠️ DevOps & Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,git,linux,bash&theme=dark" alt="DevOps" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🤖 AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/Claude_Agents_%26_MCP-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Agents & MCP" />
+    </td>
+  </tr>
+</table>
+
+<!-- ═══════════════ QUOTE ═══════════════ -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=2000&color=9CA3AF&center=true&vCenter=true&width=520&lines=%22Code+is+just+thought%2C+made+executable.%22" alt="Quote" />
+</p>
+
+<!-- ═══════════════ SUPPORT ═══════════════ -->
 <p align="center">
   <a href="https://www.buymeacoffee.com/WanneniAhmed">
     <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
   </a>
+</p>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:24243e,50:302b63,100:0f0c29&section=footer" alt="Footer" />
 </p>
