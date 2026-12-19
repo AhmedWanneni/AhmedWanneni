@@ -1,26 +1,16 @@
 <p align="center">
-  <img src="./images/cover.png" height="300px" />
+  <img src="./images/cover.png" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Ahmed Wanneni</h1>
 
-<table border="0" cellpadding="0" cellspacing="0" width="100%" style="border:none; border-collapse:collapse;">
-  <tr>
-    <td width="40%" valign="middle" style="border:none; padding:0;">
-      <p>I'm a <strong>Full-Stack &amp; AI Systems Engineer</strong> from Tunisia.</p>
-      <ul>
-        <li>💡 Exploring new technologies and building innovative solutions.</li>
-        <li>👯 Open to collaborating on web, mobile, and AI projects.</li>
-        <li>🌐 <a href="https://ahmedwanneni.com">Portfolio</a></li>
-        <li>✉️ <a href="mailto:ahmed.wanneni@gmail.com">Email me</a></li>
-        <li>💬 Ask me about development, AI agents, and philosophy.</li>
-      </ul>
-    </td>
-    <td width="60%" align="center" valign="middle" style="border:none; padding:0;">
-      <img src="./images/woman-butterfly.png" alt="Woman with a butterfly" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">I'm a <strong>Full-Stack &amp; AI Systems Engineer</strong> from Tunisia.</p>
+
+- 💡 Exploring new technologies and building innovative solutions.
+- 👯 Open to collaborating on web, mobile, and AI projects.
+- 🌐 [Portfolio](https://ahmedwanneni.com)
+- ✉️ [Email me](mailto:ahmed.wanneni@gmail.com)
+- 💬 Ask me about development, AI agents, and philosophy.
 
 <p align="center">
   <a href="https://ahmedwanneni.com">
