@@ -1,3 +1,4 @@
+```html
 <p align="center">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hands_of_God_and_Adam.jpg?width=1000" alt="The Creation of Adam - Michelangelo" width="100%" />
 </p>
@@ -6,34 +7,49 @@
 
 <h1 align="center">Hi 👋, I'm Ahmed Wanneni</h1>
 
-## 🔗 Know About Me
-
-<table>
-  <tr>
-    <td width="30%" align="center" valign="middle">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg?width=500" alt="The Astronomer (1668) by Johannes Vermeer" width="220" />
-    </td>
-    <td width="70%" valign="middle">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="border: none; border-collapse: collapse;">
+  <tr style="border: none;">
+    <td width="45%" align="left" valign="middle" style="border: none; padding: 0 8px 0 0;">
       <p><strong>Hey there! I'm Ahmed Wanneni</strong></p>
       <p>I'm a <strong>Full-Stack &amp; AI Systems Engineer</strong> from Tunisia.</p>
       <ul>
         <li>💡 I like to explore new technologies and quick hacks.</li>
-        <li>👯 I’m looking to collaborate on <strong>front-end, back-end, and AI systems projects</strong></li>
+        <li>👯 I’m looking to collaborate on <strong>front-end, back-end, and AI systems projects</strong>.</li>
         <li>🌐 Portfolio: <a href="https://ahmedwanneni.com">ahmedwanneni.com</a></li>
-        <li>✉️ Reach out to me at: <a href="mailto:ahmed.wanneni@gmail.com">ahmed.wanneni@gmail.com</a>!</li>
+        <li>✉️ Reach out: <a href="mailto:ahmed.wanneni@gmail.com">ahmed.wanneni@gmail.com</a></li>
         <li>💬 Ask me about <strong>Development, AI Agents, and Philosophy 😆</strong></li>
       </ul>
+    </td>
+
+    <td width="55%" align="center" valign="middle" style="border: none; padding: 0;">
+      <img src="./images/woman-butterfly.png" alt="Woman with a butterfly" width="100%" />
     </td>
   </tr>
 </table>
 
-## 🌐 Socials:
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23052927.svg?style=for-the-badge&logo=astro&logoColor=white)](https://ahmedwanneni.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-wanneni-758a91127/)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://fb.com/ahmed.wanneni.3/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/delmasias/)
+---
 
-# 💻 Tech Stack:
+## 🌐 Socials
+
+<p align="center">
+  <a href="https://ahmedwanneni.com">
+    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/world.svg" width="38" alt="Portfolio" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-wanneni-758a91127/">
+    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-linkedin.svg" width="38" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://fb.com/ahmed.wanneni.3/">
+    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg" width="38" alt="Facebook" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/delmasias/">
+    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-instagram.svg" width="38" alt="Instagram" />
+  </a>
+</p>
+
+---
+
+## 💻 Tech Stack
+
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white)
@@ -67,9 +83,13 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-
-
 ---
 
-Thanks a lot for your support! 💙<br>
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/WanneniAhmed)
+<p align="center">
+  Thanks a lot for your support! 💙
+  <br><br>
+  <a href="https://www.buymeacoffee.com/WanneniAhmed">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
+  </a>
+</p>
+```
