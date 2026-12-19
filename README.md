@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/cover.png" />
+  <img src="./images/cover.png" height="300px" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Ahmed Wanneni</h1>
