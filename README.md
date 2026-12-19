@@ -1,54 +1,46 @@
-```html
 <p align="center">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hands_of_God_and_Adam.jpg?width=1000" alt="The Creation of Adam - Michelangelo" width="100%" />
 </p>
 
----
-
 <h1 align="center">Hi 👋, I'm Ahmed Wanneni</h1>
 
-<table border="0" cellpadding="0" cellspacing="0" width="100%" style="border: none; border-collapse: collapse;">
-  <tr style="border: none;">
-    <td width="45%" align="left" valign="middle" style="border: none; padding: 0 8px 0 0;">
-      <p><strong>Hey there! I'm Ahmed Wanneni</strong></p>
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="border:none; border-collapse:collapse;">
+  <tr>
+    <td width="40%" valign="middle" style="border:none; padding:0;">
       <p>I'm a <strong>Full-Stack &amp; AI Systems Engineer</strong> from Tunisia.</p>
       <ul>
-        <li>💡 I like to explore new technologies and quick hacks.</li>
-        <li>👯 I’m looking to collaborate on <strong>front-end, back-end, and AI systems projects</strong>.</li>
-        <li>🌐 Portfolio: <a href="https://ahmedwanneni.com">ahmedwanneni.com</a></li>
-        <li>✉️ Reach out: <a href="mailto:ahmed.wanneni@gmail.com">ahmed.wanneni@gmail.com</a></li>
-        <li>💬 Ask me about <strong>Development, AI Agents, and Philosophy 😆</strong></li>
+        <li>💡 Exploring new technologies and building innovative solutions.</li>
+        <li>👯 Open to collaborating on web, mobile, and AI projects.</li>
+        <li>🌐 <a href="https://ahmedwanneni.com">Portfolio</a></li>
+        <li>✉️ <a href="mailto:ahmed.wanneni@gmail.com">Email me</a></li>
+        <li>💬 Ask me about development, AI agents, and philosophy.</li>
       </ul>
     </td>
-
-    <td width="55%" align="center" valign="middle" style="border: none; padding: 0;">
+    <td width="60%" align="center" valign="middle" style="border:none; padding:0;">
       <img src="./images/woman-butterfly.png" alt="Woman with a butterfly" width="100%" />
     </td>
   </tr>
 </table>
 
----
-
-## 🌐 Socials
-
 <p align="center">
   <a href="https://ahmedwanneni.com">
-    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/world.svg" width="38" alt="Portfolio" />
-  </a>&nbsp;&nbsp;&nbsp;
+    <img src="./images/portfolio.svg" width="34" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/ahmed-wanneni-758a91127/">
-    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-linkedin.svg" width="38" alt="LinkedIn" />
-  </a>&nbsp;&nbsp;&nbsp;
+    <img src="./images/linkedin.svg" width="34" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://fb.com/ahmed.wanneni.3/">
-    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-facebook.svg" width="38" alt="Facebook" />
-  </a>&nbsp;&nbsp;&nbsp;
+    <img src="./images/facebook.svg" width="34" alt="Facebook" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/delmasias/">
-    <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/brand-instagram.svg" width="38" alt="Instagram" />
+    <img src="./images/instagram.svg" width="34" alt="Instagram" />
   </a>
 </p>
 
----
-
-## 💻 Tech Stack
+## Technologies I Work With
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
@@ -83,13 +75,8 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
----
-
 <p align="center">
-  Thanks a lot for your support! 💙
-  <br><br>
   <a href="https://www.buymeacoffee.com/WanneniAhmed">
     <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
   </a>
 </p>
-```
