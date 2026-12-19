@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hands_of_God_and_Adam.jpg?width=1000" alt="The Creation of Adam - Michelangelo" width="100%" />
+  <img src="./images/cover.png" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Ahmed Wanneni</h1>
