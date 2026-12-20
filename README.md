@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <img src="./images/cover.png" width="100%" alt="Ahmed Wanneni — Full-Stack & AI Systems Engineer" />
 
-<h1>  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Ahmed Wanneni · Full-Stack &amp; AI Systems Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h1>
+<h1 style="padding-block: 1.5rem">  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Ahmed Wanneni · Full-Stack &amp; AI Systems Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h1>
 
 <p>
   <img src="https://img.shields.io/badge/📍_Tunisia-302b63?style=flat-square" alt="Location" />
@@ -20,7 +20,7 @@
 
 <ul>
   <li>💡 Exploring new technologies and building innovative solutions</li>
-  <li> Designing AI agents with LangGraph &amp; MCP</li>
+  <li>🤖 Designing AI agents with LangGraph &amp; MCPs</li>
   <li>💅 Designed: SophiaNotes, LadaQR, INKA AI</li>
   <li>🤝 Open to collaborating on <b>web</b>, <b>mobile</b>, and <b>AI</b> projects</li>
   <li>💬 Ask me about <b>development</b>, <b>AI agents</b>, and <b>philosophy </b></li>
@@ -59,8 +59,10 @@
 
 
 <!-- ═══════════════ SUPPORT ═══════════════ -->
-<h2>☕ Support my work</h2>
+<h2> Support my work ❤️</h2>
 
-<a href="https://www.buymeacoffee.com/WanneniAhmed">
-  <img width="100%" src="https://img.shields.io/badge/%E2%98%95%20%20Buy%20me%20a%20coffee-Fuel%20the%20next%20project%20%E2%9C%A8-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black&labelColor=302b63" alt="Buy Me a Coffee" />
-</a>
+<p>
+   <a href="https://www.buymeacoffee.com/WanneniAhmed">
+    <img height="44" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-Fuel%20the%20next%20project%20%E2%9C%A8-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white&labelColor=302b63" alt="Buy Me a Coffee" />
+  </a>
+</p>
