@@ -12,7 +12,6 @@
 <!-- ═══════════════ ABOUT ═══════════════ -->
 <img align="right" src="./images/woman-light-candle-8k.png" width="320" alt="Hands holding a porcelain teacup" />
 
-<h3>👋 About me</h3>
 
 <p>
   I'm a <b>Full-Stack Developer and AI Engineer </b> building high-quality web and mobile applications, MCPs, and AI agents. I have a strong background in designing scalable system architectures and writing clean, maintainable code. JavaScript is my language of choice, but I'm always up for learning new things.
